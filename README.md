@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR Records
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-records?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-records/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-records/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-records/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr-records?style=flat-square)](LICENSE.md)
+
 GDPR records of processing activities (Art. 30) for [Laravel for Rust](https://laravel.com/rust): the controller, its EU representative (Art. 27), the data protection officer (Art. 37(7)) and each processing activity, joined with the personal data declared on the [laravel-rust-gdpr](https://github.com/jeffersongoncalves/laravel-rust-gdpr) models it processes. `gdpr:ropa` prints or exports the record, and `privacy_notice` renders a privacy notice (Arts. 13 and 14) from it, in English, German, Spanish or French.
 
 Rust port of [jeffersongoncalves/laravel-gdpr-records](https://github.com/jeffersongoncalves/laravel-gdpr-records).
