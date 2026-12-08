@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-gdpr-records](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = "0.1"
-laravel-rust-gdpr-records = "0.1"
+jeffersongoncalves-laravel-rust-gdpr = "0.1"
+jeffersongoncalves-laravel-rust-gdpr-records = "0.1"
 ```
 
 ```rust
